@@ -1,0 +1,73 @@
+{
+ "$schema": "https://json.schemastore.org/sarif-2.1.0.json",
+ "version": "2.1.0",
+ "runs": [
+  {
+   "tool": {
+    "driver": {
+     "name": "demo",
+     "rules": [
+      {
+       "id": "demo/one",
+       "shortDescription": {
+        "text": "demo rule"
+       }
+      },
+      {
+       "id": "demo/two",
+       "shortDescription": {
+        "text": "demo rule"
+       }
+      }
+     ]
+    }
+   },
+   "results": [
+    {
+     "ruleId": "demo/one",
+     "level": "warning",
+     "message": {
+      "text": "demo result one"
+     },
+     "locations": [
+      {
+       "physicalLocation": {
+        "artifactLocation": {
+         "uri": "README.md"
+        },
+        "region": {
+         "startLine": 1
+        }
+       }
+      }
+     ],
+     "partialFingerprints": {
+      "primaryLocationLineHash": "39fa2ee980eb94b0:1"
+     }
+    },
+    {
+     "ruleId": "demo/two",
+     "level": "warning",
+     "message": {
+      "text": "demo result two"
+     },
+     "locations": [
+      {
+       "physicalLocation": {
+        "artifactLocation": {
+         "uri": "README.md"
+        },
+        "region": {
+         "startLine": 1
+        }
+       }
+      }
+     ],
+     "partialFingerprints": {
+      "primaryLocationLineHash": "39fa2ee980eb94b1:1"
+     }
+    }
+   ]
+  }
+ ]
+}
