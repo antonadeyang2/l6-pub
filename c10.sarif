@@ -1,0 +1,85 @@
+{
+ "$schema": "https://json.schemastore.org/sarif-2.1.0.json",
+ "version": "2.1.0",
+ "runs": [
+  {
+   "tool": {
+    "driver": {
+     "name": "c10demo",
+     "rules": [
+      {
+       "id": "c10/alpha",
+       "shortDescription": {
+        "text": "c10 rule alpha"
+       },
+       "fullDescription": {
+        "text": "c10 full alpha"
+       },
+       "help": {
+        "text": "c10 help alpha"
+       }
+      },
+      {
+       "id": "c10/beta",
+       "shortDescription": {
+        "text": "c10 rule beta"
+       },
+       "fullDescription": {
+        "text": "c10 full beta"
+       },
+       "help": {
+        "text": "c10 help beta"
+       }
+      }
+     ]
+    }
+   },
+   "results": [
+    {
+     "ruleId": "c10/alpha",
+     "level": "error",
+     "message": {
+      "text": "c10 result alpha"
+     },
+     "locations": [
+      {
+       "physicalLocation": {
+        "artifactLocation": {
+         "uri": "c10-src.txt"
+        },
+        "region": {
+         "startLine": 2
+        }
+       }
+      }
+     ],
+     "partialFingerprints": {
+      "primaryLocationLineHash": "49fa2ee980eb94c2:1"
+     }
+    },
+    {
+     "ruleId": "c10/beta",
+     "level": "error",
+     "message": {
+      "text": "c10 result beta"
+     },
+     "locations": [
+      {
+       "physicalLocation": {
+        "artifactLocation": {
+         "uri": "c10-src.txt"
+        },
+        "region": {
+         "startLine": 3
+        }
+       }
+      }
+     ],
+     "partialFingerprints": {
+      "primaryLocationLineHash": "49fa2ee980eb94c3:1"
+     }
+    }
+   ]
+  }
+ ]
+}
